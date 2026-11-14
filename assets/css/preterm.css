@@ -137,15 +137,14 @@ body{color:#000} .soc svg path{fill:#000}
 .mapcard h3{margin-bottom:24px}
 .mapscroll{overflow-x:auto;-webkit-overflow-scrolling:touch} .swipe{display:none}
 .tmap{width:100%;max-width:760px;height:auto;display:block;margin:0 auto}
-.tmap .arc,.legend .arc{fill:none;stroke:#7A1FC9;stroke-width:3.5;stroke-linecap:round}
-.tmap .arc.exp,.legend .arc.exp{stroke:#A038F2;stroke-width:1.5;opacity:.55;stroke-dasharray:4 4}
-.dT{fill:#A038F2;stroke:#fff;stroke-width:3} .dU{fill:#fff;stroke:#A038F2;stroke-width:3} .dM{fill:#7a7a7a} .dP{fill:#fff;stroke:#7a7a7a;stroke-width:2}
+.tmap .arc,.legend .arc{fill:none;stroke:#7A1FC9;stroke-width:2.25;stroke-linecap:round}
+.dT{fill:#A038F2;stroke:#fff;stroke-width:3} .dU{fill:#fff;stroke:#A038F2;stroke-width:3} .dM{fill:#A038F2;stroke:#fff;stroke-width:1.5}
 .lT{font-family:"Josefin Sans",sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;fill:#000}
 .lU{font-family:Montserrat,sans-serif;font-weight:600;font-size:13px;fill:#000}
 .lM{font-family:Montserrat,sans-serif;font-weight:400;font-size:12px;fill:#000}
 .lT,.lU,.lM{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
 .legend{list-style:none;padding:0;margin:24px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 24px;max-width:900px}
-.legend li{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.4}
+.legend li{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.4;text-align:left} .legend svg{flex:none}
 .mapnote{font-size:12px;margin:16px auto 0;max-width:640px}
 .routes{margin-top:12px;font-size:12px} .routes summary{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:.15em}
 .routes ul{margin-top:10px;padding-left:18px;display:grid;gap:6px}
